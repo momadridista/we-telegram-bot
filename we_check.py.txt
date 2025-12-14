@@ -1,0 +1,11 @@
+import os
+import requests
+from telegram import Bot
+import json
+
+WE_USER = os.getenv(0227696418)
+WE_PASS = os.getenv(A01150295705a#)
+BOT_TOKEN = os.getenv(8513367558:AAFS5p6TCr6AOs4sajRvUJnZaa96kuyGXhM)
+CHAT_ID = os.getenv(-5033562874)
+
+bot = Bot(token=BOT_TOKEN)
